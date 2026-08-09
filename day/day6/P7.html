@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Display Property</title>
+
+<style>
+    body{
+        background-color:#222;
+        margin:20px;
+    }
+
+    .demo-box{
+        margin:20px;
+        padding:30px;
+        color:black;
+        text-align:center;
+        font-weight:bold;
+    }
+
+    .block-style{
+        display:block;
+        background-color:orange;
+        height:90px;
+        line-height:60px;
+    }
+
+    .inline-block-style{
+        display:inline-block;
+        background-color:blue;
+        width:161px;
+        height:100px;
+        line-height: 80px;
+        margin:10px;
+    }
+
+    .semi-inline-block{
+        display:inline-block;
+        background-color:greenyellow;
+        color:black;
+        width:44%;
+        height:180px;
+        line-height:160px;
+        margin:10px;
+    }
+
+    .footer-style{
+        display:block;
+        background-color:gold;
+        color:black;
+        height:30px;
+        line-height:35px;
+        margin-top:20px;
+    }
+</style>
+
+</head>
+
+<body>
+
+    <div class="demo-box block-style">
+        Block 1
+    </div>
+
+    <div class="demo-box inline-block-style">Inline Block 1</div>
+    <div class="demo-box inline-block-style">Inline Block 2</div>
+    <div class="demo-box inline-block-style">Inline Block 3</div>
+    <div class="demo-box inline-block-style">Inline Block 4</div>
+    <div class="demo-box inline-block-style">Inline Block 5</div>
+    <div class="demo-box inline-block-style">Inline Block 6</div>
+
+    <br>
+
+    <div class="demo-box semi-inline-block">
+        Inline semi Block 1
+    </div>
+
+    <div class="demo-box semi-inline-block">
+        Inline semi block 2
+    </div>
+
+    <div class="demo-box footer-style">
+        Block 2
+    </div>
+
+</body>
+</html>
